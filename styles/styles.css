@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 16px;
+  background-size: cover;
+  /* Astuce : l'image remplit tout l'écran en conservant ses proportions. Combiné avec background-position:center + no-repeat pour éviter les bandes. */
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Boîte de fond semi-transparent pour lire le texte */
+h1, p, a, h2 {
+  background: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin: 8px;
+}
+
+/* Liens */
+a {
+  color: yellow;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Fonds spécifiques par page */
+body.index   { background-image: url("../images/stade.jpg"); }
+body.page1   { background-image: url("../images/coupdenvoi.jpg"); }
+body.page2   { background-image: url("../images/attaque.jpg"); }
+body.page3   { background-image: url("../images/jeu_pose.jpg"); }
+body.page4   { background-image: url("../images/tir.jpg"); }
+body.page5   { background-image: url("../images/dribble.jpg"); }
+body.page6   { background-image: url("../images/passe.jpg"); }
+body.page7   { background-image: url("../images/contre.jpg"); }
+body.victoire{ background-image: url("../images/trophee.jpg"); }
+body.defaite { background-image: url("../images/defaite.jpg"); }
+body.egalite { background-image: url("../images/egalite.jpg"); }
